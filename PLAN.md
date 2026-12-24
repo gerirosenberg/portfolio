@@ -40,7 +40,7 @@ At about 10 hours a week, that's roughly 3½–5 weeks. Full time, it's about 1�
 
 ## Part 1: Elements, without interactivity
 
-- [ ] **1. Working build and first commit** · *0.5 h*
+- [x] **1. Working build and first commit** · *0.5 h*
   - Add `src/vite-env.d.ts` with `/// <reference types="vite/client" />`, so TypeScript accepts the CSS import.
   - Run `npm run check` and open the preview.
   - Check `git status` for anything that shouldn't be public, then commit. Nothing is deployed until step 19.
