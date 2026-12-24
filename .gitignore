@@ -1,1 +1,8 @@
 .DS_Store
+node_modules/
+dist/
+*.local
+design/
+resume-*
+CLAUDE.md
+# Application-specific resumes stay off the public repo

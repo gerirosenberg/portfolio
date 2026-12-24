@@ -1,0 +1,27 @@
+@import 'tailwindcss';
+
+/* Design tokens from CLAUDE.md. Use as bg-paper, text-ink, text-moss, font-mono, etc. */
+@theme {
+  --font-mono: 'IBM Plex Mono', ui-monospace, monospace;
+  --font-sans: 'Inter', ui-sans-serif, system-ui, sans-serif;
+
+  --color-paper: #fbfbf9;
+  --color-ink: #14201a;
+  --color-muted: #46564d;
+  --color-moss: #2f6b4f;
+  --color-bark: #3b2a1c;
+  --color-sprout: #d6e8c4;
+
+  --radius-*: initial;
+}
+
+@layer base {
+  body {
+    @apply bg-paper text-ink font-sans antialiased;
+  }
+  h1,
+  h2,
+  h3 {
+    @apply font-mono;
+  }
+}
